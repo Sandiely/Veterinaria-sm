@@ -1,0 +1,81 @@
+/* GENERAL */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f2f2;
+}
+
+/* HEADER */
+header {
+  background-color: #45b5c4;
+  padding: 10px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: white;
+  font-size: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* SECCION INICIO CENTRADA */
+.inicio-contenido {
+  text-align: center;
+}
+
+/* SECCIONES */
+section {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* TITULOS */
+h2 {
+  color: #45b5c4;
+}
+
+/* IMAGEN CENTRADA */
+img {
+  display: block;
+  margin: 10px auto;
+  max-width: 250px;
+  border-radius: 8px;
+}
+
+/* LISTAS */
+ul, ol {
+  margin-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #45b5c4;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 12px;
+}
